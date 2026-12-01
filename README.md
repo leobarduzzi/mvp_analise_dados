@@ -8,8 +8,6 @@
 
 Este repositório contém o notebook [`mvp.ipynb`](mvp.ipynb), que serve simultaneamente como código executável e relatório técnico do projeto. Ele reúne análise exploratória, diagnóstico de integridade de sensores e decisões fundamentadas de pré-processamento sobre dados reais de poços de petróleo da Petrobras.
 
-Seguindo as diretrizes do MVP, **o trabalho termina na preparação e qualificação dos dados**, sem treinamento de modelos de machine learning.
-
 ---
 
 ## 1. Contexto e Problema
@@ -124,4 +122,4 @@ jupyter lab mvp.ipynb
 
 ## 9. Declaração de Uso de IA e Autoria
 
-Ferramentas de IA foram usadas apenas como apoio operacional para estruturação de código Python, formatação tabular e revisão ortográfica. A escolha das hipóteses, a fundamentação de engenharia de poço, a interpretação crítica dos resultados numéricos e as decisões de tratamento dos dados são de autoria própria do aluno Leonardo Cesar Barduzzi, que assume total responsabilidade pelo trabalho.
+Ferramentas de inteligência artificial foram empregadas como apoio operacional para estruturação de rotinas em Python, conferência de sintaxe e formatação de tabelas, bem como ferramenta auxiliar de estudo para compreensão do domínio físico e operacional descrito na documentação do *3W Dataset* — incluindo o papel dos sensores, das válvulas e das operações de prevenção e mitigação de hidratos (por meio de pesquisa guiada e geração de sínteses em áudio para apoio ao aprendizado). A definição das hipóteses, a análise exploratória, a interpretação crítica das saídas numéricas e gráficas, as decisões de pré-processamento e as conclusões finais foram conduzidas, revisadas e validadas integralmente pelo autor, que assume total responsabilidade pelo trabalho entregue.
