@@ -116,7 +116,7 @@ jupyter lab mvp.ipynb
 
 - **Decisão D1 (Remover colunas sem nenhuma medição):** Exclusão de 5 variáveis com 100% de ausência (`P-JUS-BS`, `QBS`, `T-JUS-CKP`, `P-MON-SDV-P` e `PT-P`), evitando inventar mais de 24 milhões de números sem variância.
 - **Decisão D2 (Manter leituras consecutivas idênticas):** Conservação de 24.775 linhas seguidas com o mesmo valor decorrentes da resolução do sensor a cada segundo, preservando a grade temporal regular de 1 s sem criar buracos na série histórica.
-- **Decisão D3 (Tratar códigos de sensor com erro como ausência):** Conversão de 1.439.863 valores absurdos de falha (como $-99,99$ e $-25$ °C) em `NaN` sem imputação artificial, restaurando médias físicas reais (ex.: média de `T-PDG` corrigida de $-10^{19}$ para 83,1 °C).
+- **Decisão D3 (Tratar códigos de sensor com erro como ausência):** Conversão de 3.648.922 valores absurdos de falha ou fisicamente impossíveis (como $-99,99$, $-25$ °C, $-8,63 \times 10^6$ Pa em `P-TPT` e $> 10^9$ Pa em `P-JUS-CKP`) em `NaN` sem imputação artificial, restaurando médias físicas reais (ex.: média de `T-PDG` corrigida de $-10^{19}$ para 83,11 °C e de `P-JUS-CKP` de $550,3$ MPa para $1,36$ MPa).
 
 ---
 
