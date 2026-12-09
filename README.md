@@ -31,7 +31,7 @@ O objetivo do projeto é **analisar as medições dos sensores de poços reais d
 ## 3. Hipóteses Investigadas e Resultados Principais
 
 - **Hipótese 1 ($H_1$) — A temperatura sinaliza o hidrato melhor que a pressão?**
-  - *Resultado:* **Confirmada** para o sensor da árvore submarina (`T-TPT`). Nas 7 instâncias com medições válidas, a temperatura mediana cai de 46,60 °C (normal) para 5,45 °C (com hidrato), com separação consistente (AUC $\ge 0,90$) em 6 dos 7 poços. Em contrapartida, as pressões variam muito entre poços e tendem a subir na árvore (acumulando contrapressão).
+  - *Resultado:* **Confirmada** para o sensor da árvore submarina (`T-TPT`). Nas 7 instâncias com medições válidas, a temperatura mediana cai de 46,60 °C (normal) para 5,45 °C (com hidrato), com separação consistente (AUC $\ge 0,90$) em 6 das 7 instâncias válidas. Em contrapartida, as pressões variam muito entre poços e tendem a subir na árvore (acumulando contrapressão).
 - **Hipótese 2 ($H_2$) — O hidrato aparece na produção normal ou durante manobras?**
   - *Resultado:* **Confirmada**. Das 140.920 leituras com hidrato consolidado, **95,97% ocorrem durante manobras operacionais**: 45,48% em procedimentos de reinício (*Restart*), 44,22% em lavagem de linha com diesel (*Flushing*) e 6,27% em injeção sob pressão (*Bullheading*), contra apenas 4,03% em produção contínua (*Open*).
 
@@ -68,7 +68,7 @@ Os arquivos `.parquet` brutos não são versionados no Git para manter o reposit
 
 ### No Google Colab (Recomendado)
 
-1. Abra o notebook pelo botão badge acima ou pelo link:  
+1. Abra o notebook pelo badge acima ou pelo link:  
    `https://colab.research.google.com/github/leobarduzzi/mvp_analise_dados/blob/main/mvp.ipynb`.
 2. Para salvar com permissão de edição (exigência da entrega): vá em `Arquivo → Salvar uma cópia no Drive` e compartilhe o link da sua cópia com permissão de edição para qualquer pessoa com o link.
 3. No menu, clique em `Ambiente de execução → Executar tudo`.
@@ -115,7 +115,7 @@ jupyter lab mvp.ipynb
 ## 8. Decisões de Pré-Processamento (D1 a D3)
 
 - **Decisão D1 (Remover colunas sem nenhuma medição):** Exclusão de 5 variáveis com 100% de ausência (`P-JUS-BS`, `QBS`, `T-JUS-CKP`, `P-MON-SDV-P` e `PT-P`), evitando inventar mais de 24 milhões de números sem variância.
-- **Decisão D2 (Manter leituras consecutivas idênticas):** Conservação de 24.775 linhas seguidas com mesmo valor decorrentes da resolução do sensor a cada segundo, preservando a grade temporal regular de 1 s sem criar buracos na série histórica.
+- **Decisão D2 (Manter leituras consecutivas idênticas):** Conservação de 24.775 linhas seguidas com o mesmo valor decorrentes da resolução do sensor a cada segundo, preservando a grade temporal regular de 1 s sem criar buracos na série histórica.
 - **Decisão D3 (Tratar códigos de sensor com erro como ausência):** Conversão de 1.439.863 valores absurdos de falha (como $-99,99$ e $-25$ °C) em `NaN` sem imputação artificial, restaurando médias físicas reais (ex.: média de `T-PDG` corrigida de $-10^{19}$ para 83,1 °C).
 
 ---
