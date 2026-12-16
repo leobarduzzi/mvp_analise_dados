@@ -1,6 +1,7 @@
 # Estudo de Sensores Submarinos: Obstrução por Hidrato no 3W Dataset (Evento 8)
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/leobarduzzi/mvp_analise_dados/blob/main/mvp.ipynb)
+[![Abrir no Colab (Google Drive)](https://img.shields.io/badge/Colab-Google%20Drive%20%28Editor%29-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1DEybjysdL2wRpT1TrkQcj8dpP8tgbhF4?usp=sharing)
+[![Abrir no Colab (GitHub)](https://img.shields.io/badge/Colab-GitHub-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/leobarduzzi/mvp_analise_dados/blob/main/mvp.ipynb)
 
 **Aluno:** Leonardo Cesar Barduzzi  
 **Matrícula:** 4052026001555  
