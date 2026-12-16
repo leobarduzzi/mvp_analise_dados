@@ -5,6 +5,7 @@
 **Aluno:** Leonardo Cesar Barduzzi  
 **Matrícula:** 4052026001555  
 **Curso:** Sprint: Análise de Dados e Boas Práticas (PUC-Rio)  
+**Google Colab (Drive):** <https://colab.research.google.com/drive/1DEybjysdL2wRpT1TrkQcj8dpP8tgbhF4?usp=sharing>  
 
 Este repositório contém o notebook [`mvp.ipynb`](mvp.ipynb), que serve simultaneamente como código executável e relatório técnico do projeto. Ele reúne análise exploratória, diagnóstico de integridade de sensores e decisões fundamentadas de pré-processamento sobre dados reais de poços de petróleo da Petrobras.
 
@@ -68,10 +69,10 @@ Os arquivos `.parquet` brutos não são versionados no Git para manter o reposit
 
 ### No Google Colab (Recomendado)
 
-1. Abra o notebook pelo badge acima ou pelo link:  
-   `https://colab.research.google.com/github/leobarduzzi/mvp_analise_dados/blob/main/mvp.ipynb`.
-2. Para salvar com permissão de edição (exigência da entrega): vá em `Arquivo → Salvar uma cópia no Drive` e compartilhe o link da sua cópia com permissão de edição para qualquer pessoa com o link.
-3. No menu, clique em `Ambiente de execução → Executar tudo`.
+1. Abra diretamente a cópia entregue no Google Drive:  
+   <https://colab.research.google.com/drive/1DEybjysdL2wRpT1TrkQcj8dpP8tgbhF4?usp=sharing>  
+   *(Ou abra a partir do GitHub pelo badge acima / link `https://colab.research.google.com/github/leobarduzzi/mvp_analise_dados/blob/main/mvp.ipynb`.)*
+2. No menu, clique em `Ambiente de execução → Executar tudo`.
 
 ### Em Ambiente Local
 
